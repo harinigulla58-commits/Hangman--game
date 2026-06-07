@@ -1,0 +1,7 @@
+# No external libraries required.
+# Uses Python standard library only.
+
+# Optional
+python>=3.8
+
+Since the project only uses Python's built-in random module, no additional packages need to be installed.
